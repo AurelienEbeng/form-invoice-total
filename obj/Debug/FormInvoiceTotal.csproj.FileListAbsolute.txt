@@ -1,0 +1,21 @@
+C:\Users\EUROPEONLINE\Desktop\Summer Classes\OOP\FormInvoiceTotal\obj\Debug\FormInvoiceTotal.csproj.AssemblyReference.cache
+C:\Users\EUROPEONLINE\Desktop\Summer Classes\OOP\FormInvoiceTotal\obj\Debug\FormInvoiceTotal.csproj.SuggestedBindingRedirects.cache
+C:\Users\EUROPEONLINE\Desktop\Summer Classes\OOP\FormInvoiceTotal\obj\Debug\FormInvoiceTotal.Form1.resources
+C:\Users\EUROPEONLINE\Desktop\Summer Classes\OOP\FormInvoiceTotal\obj\Debug\FormInvoiceTotal.Properties.Resources.resources
+C:\Users\EUROPEONLINE\Desktop\Summer Classes\OOP\FormInvoiceTotal\obj\Debug\FormInvoiceTotal.csproj.GenerateResource.cache
+C:\Users\EUROPEONLINE\Desktop\Summer Classes\OOP\FormInvoiceTotal\obj\Debug\FormInvoiceTotal.csproj.CoreCompileInputs.cache
+C:\Users\EUROPEONLINE\Desktop\Summer Classes\OOP\FormInvoiceTotal\bin\Debug\FormInvoiceTotal.exe.config
+C:\Users\EUROPEONLINE\Desktop\Summer Classes\OOP\FormInvoiceTotal\bin\Debug\FormInvoiceTotal.exe
+C:\Users\EUROPEONLINE\Desktop\Summer Classes\OOP\FormInvoiceTotal\bin\Debug\FormInvoiceTotal.pdb
+C:\Users\EUROPEONLINE\Desktop\Summer Classes\OOP\FormInvoiceTotal\obj\Debug\FormInvoiceTotal.exe
+C:\Users\EUROPEONLINE\Desktop\Summer Classes\OOP\FormInvoiceTotal\obj\Debug\FormInvoiceTotal.pdb
+C:\Users\EUROPEONLINE\Desktop\LaSalleCollege\Session 3(Summer 2023)\OOP\FormInvoiceTotal\bin\Debug\FormInvoiceTotal.exe.config
+C:\Users\EUROPEONLINE\Desktop\LaSalleCollege\Session 3(Summer 2023)\OOP\FormInvoiceTotal\bin\Debug\FormInvoiceTotal.exe
+C:\Users\EUROPEONLINE\Desktop\LaSalleCollege\Session 3(Summer 2023)\OOP\FormInvoiceTotal\bin\Debug\FormInvoiceTotal.pdb
+C:\Users\EUROPEONLINE\Desktop\LaSalleCollege\Session 3(Summer 2023)\OOP\FormInvoiceTotal\obj\Debug\FormInvoiceTotal.csproj.AssemblyReference.cache
+C:\Users\EUROPEONLINE\Desktop\LaSalleCollege\Session 3(Summer 2023)\OOP\FormInvoiceTotal\obj\Debug\FormInvoiceTotal.Form1.resources
+C:\Users\EUROPEONLINE\Desktop\LaSalleCollege\Session 3(Summer 2023)\OOP\FormInvoiceTotal\obj\Debug\FormInvoiceTotal.Properties.Resources.resources
+C:\Users\EUROPEONLINE\Desktop\LaSalleCollege\Session 3(Summer 2023)\OOP\FormInvoiceTotal\obj\Debug\FormInvoiceTotal.csproj.GenerateResource.cache
+C:\Users\EUROPEONLINE\Desktop\LaSalleCollege\Session 3(Summer 2023)\OOP\FormInvoiceTotal\obj\Debug\FormInvoiceTotal.csproj.CoreCompileInputs.cache
+C:\Users\EUROPEONLINE\Desktop\LaSalleCollege\Session 3(Summer 2023)\OOP\FormInvoiceTotal\obj\Debug\FormInvoiceTotal.exe
+C:\Users\EUROPEONLINE\Desktop\LaSalleCollege\Session 3(Summer 2023)\OOP\FormInvoiceTotal\obj\Debug\FormInvoiceTotal.pdb
